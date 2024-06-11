@@ -12,7 +12,7 @@ Mod name: My Mod
 Mod description: This is a template mod that shows people how to use this tool!
 Icon path (absolute, don't use quotes in your path): C:/Users/Twin/Desktop/MyMod/preview.png
 Content Path (absolute, don't use quotes in your path): C:/Users/Twin/Desktop/MyMod/
-Tags (comma separated): Example, GitHub
+Tags (comma separated): Example,GitHub
 ```
 
 ## Update Menu
@@ -22,6 +22,6 @@ Workshop Item ID: 3143047363
 Mod description (leave blank to not change): This is a template mod that shows people how to use this tool!
 Icon path (absolute, don't use quotes in your path, leave blank to not change): C:/Users/Twin/Desktop/MyMod/preview.png
 Content Path (absolute, don't use quotes in your path, leave blank to not change): C:/Users/Twin/Desktop/MyMod/
-Tags (comma separated, leave blank to not change): Example, GitHub
+Tags (comma separated, leave blank to not change): Example,GitHub
 Update notes: Cool little update
 ```
